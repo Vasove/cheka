@@ -1,0 +1,16 @@
+{
+ "name": "Мої витрати",
+ "short_name": "Витрати",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#101416",
+ "theme_color": "#101416",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
